@@ -51,15 +51,15 @@ int main(){
 
 
 void read_file (string fileName){
-    ifstream inFile("C:\\Users\\HP\\Documents\\Siting\\USM\\Y1 Sem1\\CPT111 CCA101\\Ctrl-Grade\\student.txt");
+    ifstream inFile("student.txt");
 
-    if (!inFile){
+        if (!inFile){
         cout << "Error opening file: " << fileName << endl;
         return;
     }else{
         cout << "File opened successfully: " << fileName << endl;
     }
-    
+
     for (count = 0; count < NUM_STUDENT; count++){
         inFile >> studentID[count];
         inFile.ignore();
