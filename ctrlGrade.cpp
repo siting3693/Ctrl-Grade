@@ -33,13 +33,16 @@ double CWMark[NUM_STUDENT];
 int count;
 
 int main(){
-    read_file("student.txt");
-    prediction_report("prediction_report.txt");
-
+    //read_file("student.txt");
+    //prediction_report("prediction_report.txt");
+/*
     for (count = 0; count < NUM_STUDENT; count++){
         student_report(count);
     }
-
+*/
+    ofstream outFile("student_reports.txt");
+    outFile << "Individual Student Reports" << endl;
+    outFile.close();
 
     cout << "Prediction report and individual student reports have been generated successfully." << endl;
     
@@ -48,8 +51,15 @@ int main(){
 
 
 void read_file (string fileName){
-    ifstream inFile(fileName.c_str());
+    ifstream inFile("C:\\Users\\HP\\Documents\\Siting\\USM\\Y1 Sem1\\CPT111 CCA101\\Ctrl-Grade\\student.txt");
 
+    if (!inFile){
+        cout << "Error opening file: " << fileName << endl;
+        return;
+    }else{
+        cout << "File opened successfully: " << fileName << endl;
+    }
+    
     for (count = 0; count < NUM_STUDENT; count++){
         inFile >> studentID[count];
         inFile.ignore();
