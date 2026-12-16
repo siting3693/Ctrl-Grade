@@ -7,6 +7,7 @@
 # Generated reports
 prediction_report.txt
 student_report_*.txt
+[0-9][0-9][0-9][0-9][0-9][0-9].txt
 
 # VS Code local settings
 .vscode/*.code-workspace
