@@ -34,14 +34,14 @@ Run the executable from the project directory:
 .\ctrlGrade.exe
 ```
 
-`student.txt` must remain in the same directory as the executable.
+The repository includes `student.txt` as the example input dataset. Keep it in the project directory and run the program from that directory; the program loads this file automatically.
 
 ## Input Format
 
-Each line in `student.txt` contains:
+Each line in the example `student.txt` contains:
 
 ```text
 StudentID StudentName<TAB> CW1 CW2 CW3 CW4 CW5 CW6
 ```
 
-Names in the included dataset are sample data. Replace them before distributing the project if they represent real students.
+The included names and records are sample data. Replace them before distributing the project if they represent real students.
