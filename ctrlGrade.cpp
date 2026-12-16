@@ -1,5 +1,3 @@
-%%writefile gradeTrack.cpp
-
 /*
     Project Title   : CTRL + GRADE
     Course          : CCA101 - Principles of Programming
@@ -624,23 +622,8 @@ void read_file (ifstream &inFile, int studentID[], string studentName[], int CW1
     string line;
     int count = 0;
 
-<<<<<<< HEAD
     // Reads and store each student's information
     while(inFile >> studentID[count]){
-=======
-void read_file (string fileName){
-    ifstream inFile("student.txt");
-
-    if (!inFile){
-        cout << "Error opening file: " << fileName << endl;
-        return;
-    }else{
-        cout << "File opened successfully: " << fileName << endl;
-    }
-
-    for (count = 0; count < NUM_STUDENT; count++){
-        inFile >> studentID[count];
->>>>>>> b093c67f7a48ea6cd0e050921dfae1d323c6ce10
         inFile.ignore();
         getline(inFile, studentName[count], '\t');
         inFile >> CW1[count] >> CW2[count] >> CW3[count] >> CW4[count] >> CW5[count] >> CW6[count];

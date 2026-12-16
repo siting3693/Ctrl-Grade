@@ -1,0 +1,12 @@
+# Build outputs
+*.exe
+*.out
+*.o
+*.obj
+
+# Generated reports
+prediction_report.txt
+student_report_*.txt
+
+# VS Code local settings
+.vscode/*.code-workspace
